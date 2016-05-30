@@ -1,6 +1,6 @@
 # TECH TIPs & NOTEs
 ## cocos2dx
-* [cocos2dx性能优化]
+* [[cocos2dx性能优化]]
 
 ## unity3d
 
