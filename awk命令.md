@@ -12,9 +12,10 @@ drwxr-xr-x  4 pp3288  staff       136  1 18  2014 temp
 drwxr-xr-x  6 pp3288  staff       204  6 25  2014 tempWorkSpace
 </pre>
 而awk以空白键或制表键分隔上面这两条记录，$9表示文件名，所以上面这条命令会输出:
+<pre>
  temp
  tempWorkspace
-
+</pre>
 
 ===举例2===
  cat /etc/passwd |awk  -F ':'  '{print $1"\t"$7}'
