@@ -1,0 +1,1 @@
+[简明Python教程](http://sebug.net/paper/python/index.html)
