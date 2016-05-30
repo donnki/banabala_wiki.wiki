@@ -27,4 +27,4 @@
 4. 使用证书进行签名：<code>codesign -f -s "$SIGNATURE" --entitlements entitlements.plist "Payload/$APP_NAME.app"</code><br>
 5. zip打包文件：<code>zip -qr "$APP_NAME.ipa" Payload/</code>
 
-在[build_adhoc_tools](https://github.com/donnki/banabala_wiki/tree/master/build_adhoc_tools) 中已将shell脚本做好，直接改下配置运行 
+在 [build_adhoc_tools](https://github.com/donnki/banabala_wiki/tree/master/build_adhoc_tools) 中已将shell脚本做好，直接改下配置运行 
