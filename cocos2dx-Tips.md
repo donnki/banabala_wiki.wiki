@@ -3,7 +3,6 @@
 1. Cocos lua加载本地JSON文件：
 <pre>
 require "json"
-
 local jsonSrc = cc.FileUtils:getInstance():getStringFromFile("res/somefile.txt")
 local jsonLuaTable = json.decode(jsonSrc)
 </pre>
