@@ -23,6 +23,9 @@
 * [[JavaScript]]
 
 ## C/S Foundation
+* [[Algorithm Notes]]
+* [[OpenGL]]
+* [[Network&TCP/IP]]
 
 ## Interview
 
