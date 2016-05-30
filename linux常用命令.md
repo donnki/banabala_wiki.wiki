@@ -5,6 +5,6 @@
 * [U盘安装win8(win7)+centos7双系统](http://jingyan.baidu.com/article/1709ad80b28cf74634c4f0d5.html)
 * [增加swap分区大小](http://www.centoscn.com/CentOS/Intermediate/2014/0222/2446.html CentOS)
 * [使用 RSA 密钥对进行 SSH 登录验证](https://wiki.tuna.tsinghua.edu.cn/SshKeyHowto)
-* 查看某一端口的占用情况： lsof -i:端口号 
- 停止firewall：systemctl stop firewalld.service 
+* 查看某一端口的占用情况： lsof -i:端口号 <br>
+ 停止firewall：systemctl stop firewalld.service <br>
  禁止firewall开机启动：systemctl disable firewalld.service
