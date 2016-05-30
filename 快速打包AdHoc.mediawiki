@@ -24,4 +24,5 @@
 </dict>
 </plist>
 </pre>
-4. 使用证书进行签名：<code>codesign -f -s "$SIGNATURE" --entitlements entitlements.plist "Payload/$APP_NAME.app"</code>
+4. 使用证书进行签名：<code>codesign -f -s "$SIGNATURE" --entitlements entitlements.plist "Payload/$APP_NAME.app"</code><br>
+5. zip打包文件：<code>zip -qr "$APP_NAME.ipa" Payload/</code>
