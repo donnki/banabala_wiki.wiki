@@ -40,6 +40,10 @@
 ## OpenSource
 
 ## Architecture
+* [[服务器基础、架构相关]]
+* [[风格之争：Coroutine模型 vs 非阻塞/异步IO(callback)]]
+* [新一代MMO架构（Next Generation MMO Architecture 翻译） ](http://blog.chinaunix.net/uid-429659-id-3396370.html )
+* [[游戏常用设计模式]]
 
 ## Others
 * [[to be R&D]]
