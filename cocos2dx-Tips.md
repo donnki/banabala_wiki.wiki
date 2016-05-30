@@ -10,7 +10,7 @@
         return glSurfaceView;
     }
 </pre>
-1. 
+1. 本地数据加密存储及校验
 以下代码将key, value组合成一个字符串并生成sha1摘要码。
 <pre>
 std::string cypto_key_value(const char* key, const char *value) {
