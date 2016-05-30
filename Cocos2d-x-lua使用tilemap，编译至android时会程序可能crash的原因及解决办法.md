@@ -16,5 +16,3 @@ Crash dump is completed
 网上搜索+猜测得出应该是TMX引用本地资源文件的问题：在ANDROID上TMX引用本地资源文件，图块和TMX没放在同一个目录，会导致上述问题。
 
 解决办法是将TMX文件和引用的图片资源文件放到同一个目录里。。
-
-[[category:cocos2dx]]
