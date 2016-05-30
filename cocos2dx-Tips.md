@@ -21,6 +21,9 @@ cocos2d: [LUA ERROR] [string "require "src/main.lua""]:1: module 'src/main.lua' 
 解决办法:
 在xcode工程中将Valid Architectures中去掉arm64选项，并将Build Active Architecture Only均设为No。
 需要注意的是，要将所有lib库文件的编译均采用这种设置，否则将链接时将出现一大堆Undefined symbols for architecture armv7之类的错
+
+1. Cocos2dx 3.3 lua require 找不到.luac的提示的解决办法
+这因为在每次读lua文件的时候，都会先检查有没有同名后缀为.luac的二进制文件，如果没有找到就会提示这个错误。如果不需要这个功能，可以在\frameworks\cocos2d-x\cocos\scripting\lua-bindings\manual\Cocos2dxLuaLoader.cpp中修改cocos2dx_lua_loader函数，让引擎不再查找.luac即可
 1. 使用Cocos lua加载本地JSON文件：
 <pre>
 require "json"
@@ -65,6 +68,3 @@ std::string cypto_key_value(const char* key, const char *value) {
 
 * 遗留问题
 # 只能做数据有效性校验，当数据被更改过后，无法读取回原来的值。解决办法：可以考虑将value值（v0表示）和hash码按一定次序拼成一个字符串存储，校验时将字符串还原成value值(v1)和hash码，检查hash码如果发现不匹配，则将v1再做一次检测，校验成功则证明玩家只改过value值，可以返回并写入新的v1值。如果校验失败则证明玩家将hash也改过，直接返回0。
-
-1. Cocos2dx 3.3 lua require 找不到.luac的提示的解决办法
-这因为在每次读lua文件的时候，都会先检查有没有同名后缀为.luac的二进制文件，如果没有找到就会提示这个错误。如果不需要这个功能，可以在\frameworks\cocos2d-x\cocos\scripting\lua-bindings\manual\Cocos2dxLuaLoader.cpp中修改cocos2dx_lua_loader函数，让引擎不再查找.luac即可
