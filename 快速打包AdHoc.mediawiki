@@ -11,8 +11,7 @@
 ===过程===
 # 从Build/Products/Debug-iphoneos/中拷出XXXX.app至一个临时目录Payload
 # 删除Payload/XXXX.app/_CodeSignature/目录
-# 新建一个entitlements.plist文件，内容如下
-<pre>
+# 新建一个entitlements.plist文件，内容如下<pre>
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
@@ -22,6 +21,5 @@
 <key>get-task-allow</key>
 <false/>
 </dict>
-</plist>
-</pre>
+</plist></pre>
 # 使用证书进行签名：`codesign -f -s "$SIGNATURE" --entitlements entitlements.plist "Payload/$APP_NAME.app"`
