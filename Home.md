@@ -15,6 +15,7 @@
 ## Game Server
 
 ## linux & osx
+* [[linux常用命令]]
 
 ## Program Languages
 * [[Lua]]
