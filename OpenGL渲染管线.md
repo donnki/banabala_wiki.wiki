@@ -1,6 +1,5 @@
+下面是OpenGL渲染管线的示意图：（图中淡蓝色区域是可以编程的阶段）
 
-;下面是OpenGL渲染管线的示意图：（图中淡蓝色区域是可以编程的阶段）
-[[文件:范例.jpg]]
 ===OpenGL的渲染管线主要包括===
 * 准备顶点数据（通过VBO、VAO和Vertex attribute来传递数据给OpenGL）
 * 顶点处理（这里主要由Vertex Shader来完成，从上图中可以看出，它还包括可选的Tessellation和Geometry shader阶段）
