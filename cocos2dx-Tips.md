@@ -1,5 +1,29 @@
 1.  mac下cc.UserDefault文件存放的路径为~/Library/Preferences/【包名】.plist
 1.  分割TexturePacker生成的plist文件小工具，代码详见plist_split
+1. Cocos lua编译成luac后iOS 64位报错,使用Luajit将lua编译成二进制luac文件后，在32位IOS设备中运行正常，但是在64位IOS设备中运行（iPad Air、iPhone5s、6、6 plus）时，日志报错如下：
+<pre>
+cocos2d: [LUA ERROR] load "src/main.luac", error: syntax error during pre-compilation.
+cocos2d: [LUA ERROR] [string "require "src/main.lua""]:1: module 'src/main.lua' not found:
+    no field package.preload['src/main.lua']src/main.luac: bad header in precompiled chunk
+    no file './src/main/lua.lua'
+    no file '/usr/local/share/lua/5.1/src/main/lua.lua'
+    no file '/usr/local/share/lua/5.1/src/main/lua/init.lua'
+    no file '/usr/local/lib/lua/5.1/src/main/lua.lua'
+    no file '/usr/local/lib/lua/5.1/src/main/lua/init.lua'
+    no file './src/main/lua.so'
+    no file '/usr/local/lib/lua/5.1/src/main/lua.so'
+    no file '/usr/local/lib/lua/5.1/loadall.so'
+    no file './src/main.so'
+    no file '/usr/local/lib/lua/5.1/src/main.so'
+    no file '/usr/local/lib/lua/5.1/loadall.so'
+</pre>
+
+原因是luajit暂时不支持64位编译。
+
+解决办法:
+在xcode工程中将Valid Architectures中去掉arm64选项，并将Build Active Architecture Only均设为No。
+需要注意的是，要将所有lib库文件的编译均采用这种设置，否则将链接时将出现一大堆Undefined symbols for architecture armv7之类的错
+
 1. Cocos lua加载本地JSON文件：
 <pre>
 require "json"
