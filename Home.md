@@ -17,8 +17,9 @@
 ## linux & osx
 
 ## Program Languages
-* Lua
-* Python
+* [[Lua]]
+* [[Python]]
+* [[JavaScript]]
 
 ## C/S Foundation
 
