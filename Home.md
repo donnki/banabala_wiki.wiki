@@ -9,6 +9,11 @@
 ## unity3d
 
 ## iOS
+* [[Xcode编译时，引用的Resource文件不自动更新的解决办法]]
+* [[armv6, armv7, armv7s的区别]]
+* iOS多线程：[[GCD]]、[[NSOperation]]、[[NSThread]]
+* [[iOS Tips]]
+* [[iOS jailbreak development]]
 
 ## Android
 * [[Dalvik]]
