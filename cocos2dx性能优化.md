@@ -1,0 +1,5 @@
+* [粒子系统的加载优化](http://www.cocoachina.com/bbs/read.php?tid=195995)
+* [Cocos2dx对精灵的优化](http://www.cocoachina.com/bbs/read.php?tid=196135)
+* [Cocos2d-x + Lua游戏的优化总结](http://cn.cocos2d-x.org/tutorial/show?id=2797)
+* [如何优化cocos2d程序的内存使用和程序大小：纹理优化](http://www.cnblogs.com/zilongshanren/archive/2012/12/09/2810017.html)
+* [如何优化cocos2d程序的内存使用和程序大小：包体积优化](http://www.cnblogs.com/zilongshanren/archive/2012/12/16/2820352.html)
