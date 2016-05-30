@@ -17,14 +17,11 @@ cocos2d: [LUA ERROR] [string "require "src/main.lua""]:1: module 'src/main.lua' 
     no file '/usr/local/lib/lua/5.1/src/main.so'
     no file '/usr/local/lib/lua/5.1/loadall.so'
 </pre>
-
 原因是luajit暂时不支持64位编译。
-
 解决办法:
 在xcode工程中将Valid Architectures中去掉arm64选项，并将Build Active Architecture Only均设为No。
 需要注意的是，要将所有lib库文件的编译均采用这种设置，否则将链接时将出现一大堆Undefined symbols for architecture armv7之类的错
-
-1. Cocos lua加载本地JSON文件：
+1. 使用Cocos lua加载本地JSON文件：
 <pre>
 require "json"
 local jsonSrc = cc.FileUtils:getInstance():getStringFromFile("res/somefile.txt")
