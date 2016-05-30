@@ -11,6 +11,7 @@
 ## iOS
 
 ## Android
+* [[Dalvik]]
 
 ## Game Server
 
