@@ -24,4 +24,4 @@
 </dict>
 </plist>
 </pre>
-1. 使用证书进行签名：`codesign -f -s "$SIGNATURE" --entitlements entitlements.plist "Payload/$APP_NAME.app"`
+# 使用证书进行签名：`codesign -f -s "$SIGNATURE" --entitlements entitlements.plist "Payload/$APP_NAME.app"`
