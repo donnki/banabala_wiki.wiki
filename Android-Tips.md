@@ -1,0 +1,1 @@
+1. 查看进程使用内存情况，可以使用命令： adb shell dumpsys meminfo
