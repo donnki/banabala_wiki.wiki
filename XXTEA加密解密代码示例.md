@@ -1,9 +1,9 @@
 使用以下命令：
 <pre>./pack_files.sh -i /Users/pp3288/Desktop/temp/img -o ./img -ek XXTEA -es MY_SIGN_STRING </pre>
-:pack_files.sh 是quick-cocos里对文件加密打包的工具，详见[[文件:pack_files.zip]]
-:下面的ResourcesDecode.h也可以在该ZIP文件里找到
+pack_files.sh 是quick-cocos里对文件加密打包的工具，详见[[文件:`pack_files`.zip]]
+下面的ResourcesDecode.h也可以在该ZIP文件里找到
 
-; 以下是一串应用ResourcesDecode来解密上面生成的加密PNG文件的例子
+以下是一串应用ResourcesDecode来解密上面生成的加密PNG文件的例子
 <pre>
     ResourcesDecode::sharedDecode()->setXXTeaKey("XXTEA", strlen("XXTEA"), "MY_SIGN_STRING", strlen("MY_SIGN_STRING"));
     cocos2d::Scene* scene = cocos2d::Director::getInstance()->getRunningScene();
