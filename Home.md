@@ -19,6 +19,7 @@
 ## Android
 * [[Dalvik]]
 * [[Android Secure&Hack]]
+* [[Android Tips]]
 
 ## Game Server
 
