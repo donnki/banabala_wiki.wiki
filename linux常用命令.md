@@ -1,4 +1,27 @@
-* [[查看、改变系统配置相关命令]]
+* 查看、改变系统配置相关命令
+</pre>
+查看linux版本： 
+lsb_release -a
+查看当前目录下文件/文件夹大小
+du -sh *
+查看硬盘情况
+df -ah
+关闭linux防火墙(CentOS默认开启防火墙，导致局域网或外网无法访问80等端口)，可以使用以下命令直接关闭防火墙。。 CentOS下配置iptables防火墙,参考文章http://os.51cto.com/art/201103/249398.htm
+/etc/init.d/iptables stop
+或service iptables stop
+修改网卡配置
+vi /etc/sysconfig/network-scripts/ifcfg-eth0
+开启、关闭自启动的服务
+chkconfig httpd on/off
+不过要注意的是，如果某个服务尚未被添加到chkconfig列表中，则现需要使用–add参数将其添加进去：
+chkconfig –add postfix
+如果要查询当前所有自动启动的服务，可以输入：
+chkconfig –list
+但是这样显示东西太多了，看起来很晕。如果只想看指定的服务怎么办呢？这个时候只需要在“–list”之后加上服务名就好了，比如查看httpd服务是否为自动启动，就输入：
+chkconfig –list httpd
+重启网络服务 执行命令
+service network restart 或 /etc/init.d/network restart
+</pre>
 * ls 列出文件目录（可以含子目录）及文件的完整路径
 <pre>
 1、列出当前目录的文件、文件夹完整路径
