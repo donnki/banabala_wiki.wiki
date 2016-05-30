@@ -2,6 +2,8 @@
 ## cocos2dx
 * [[cocos2dx性能优化]]
 * [[cocos2dx源码分析]]
+* [[cocos2dx技术文章（转载）]]
+* [[cocos2dx Tips]]
 
 ## unity3d
 
